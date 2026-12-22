@@ -217,7 +217,7 @@ export async function initMap(features) {
     filter: ['has', 'point_count'],
     layout: {
       'text-field': '{point_count_abbreviated}',
-      'text-font': ['Open Sans Semibold', 'Arial Unicode MS Bold'],
+      'text-font': ['Open Sans Bold'],
       'text-size': 12,
     },
     paint: { 'text-color': '#fff' },
@@ -273,7 +273,7 @@ export async function initMap(features) {
     layout: {
       visibility: 'none',
       'text-field': ['to-string', ['get', 'count']],
-      'text-font': ['Open Sans Semibold', 'Arial Unicode MS Bold'],
+      'text-font': ['Open Sans Bold'],
       'text-size': 11,
       'text-anchor': 'center',
       'text-allow-overlap': true,
